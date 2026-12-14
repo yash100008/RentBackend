@@ -53,8 +53,9 @@ public class BookingController {
 	
 //	get booking by customer id
 	@GetMapping("/customer/{customer}")
-	public List<Booking> getBookingByCustomerId(@PathVariable Long customerID){
-		return bookingservice.getBookingByCustomerId(customerID);
+	public List<Booking> getBookingByCustomerId(
+	        @PathVariable("customer") Long customerID) {
+	    return bookingservice.getBookingByCustomerId(customerID);
 	}
 	
 //	search booking by name
