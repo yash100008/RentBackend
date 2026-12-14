@@ -19,7 +19,7 @@ import com.ren.service.CustomerService;
 
 @RestController
 @RequestMapping("/api/customers")
-@CrossOrigin(origins = "http://localhost:5173")
+//@CrossOrigin(origins = "http://localhost:5173")
 public class CustomerController {
 	
 	@Autowired

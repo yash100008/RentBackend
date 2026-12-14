@@ -20,7 +20,7 @@ import com.ren.service.CarService;
 
 @RestController
 @RequestMapping("api/cars")
-@CrossOrigin(origins = "http://localhost:5173")
+//@CrossOrigin(origins = "http://localhost:5173")
 public class CarController {
         
 	@Autowired
